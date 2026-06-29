@@ -1,3 +1,10 @@
+/**
+ * @file RelifePage.tsx
+ * 通用子页面壳 — 供简单内容页复用
+ *
+ * 提供：RelifeShell 布局、页面标题区、返回链接、GSAP 滚动 reveal。
+ * Screen 03–07 等复杂页使用 ScreenLayout；此组件用于轻量子页扩展。
+ */
 "use client";
 
 import Link from "next/link";
