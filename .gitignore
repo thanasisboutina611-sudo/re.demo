@@ -40,5 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# admin runtime data
-/data/admin-store.json
+# local git bundle for manual upload
+re.demo.bundle

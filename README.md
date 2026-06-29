@@ -40,11 +40,6 @@ src/
 public/assets/              # 游戏素材图片
 ```
 
-## 管理后台（可选）
-
-- 地址：`/admin/login`
-- 默认密码：`admin123`（环境变量 `ADMIN_PASSWORD` 可改）
-
 ## 技术栈
 
 - Next.js 16 · React 19 · TypeScript
