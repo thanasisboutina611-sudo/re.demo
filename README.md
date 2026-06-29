@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Re:Life Demo — 镜相世界前台
 
-## Getting Started
+区块链元宇宙 + AI 记忆重建（Reappear）+ NFT 市场 + 质押/节点生态的 Next.js 演示站点。
 
-First, run the development server:
+## 在线预览
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# 打开 http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 前台页面结构
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| 路由 | 路由文件 | 页面组件 |
+|------|----------|----------|
+| `/` | `src/app/page.tsx` | `components/relife/RelifeHome.tsx` |
+| `/reappear` | `src/app/reappear/page.tsx` | `pages/ReappearPage.tsx` |
+| `/metaverse` | `src/app/metaverse/page.tsx` | `pages/MetaversePage.tsx` |
+| `/market` | `src/app/market/page.tsx` | `pages/MarketPage.tsx` |
+| `/tokenomics` | `src/app/tokenomics/page.tsx` | `pages/TokenomicsPage.tsx` |
+| `/staking` | `src/app/staking/page.tsx` | `pages/StakingPage.tsx` |
+| `/nodes` | `src/app/nodes/page.tsx` | `pages/NodesPage.tsx` |
+| `/profile` | `src/app/profile/page.tsx` | `pages/ProfilePage.tsx` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 核心目录
 
-## Learn More
+```
+src/
+├── app/                    # Next.js App Router 路由
+│   ├── page.tsx            # 首页入口
+│   ├── layout.tsx          # 根布局 + SEO
+│   └── globals.css         # 前台全局样式（紫色主题）
+├── components/relife/      # 前台 UI 组件
+│   ├── RelifeShell.tsx     # Header + 底部 Tab
+│   ├── ScreenLayout.tsx    # 子页卡片布局 (Screen 03–07)
+│   └── pages/              # 各子页面实现
+├── lib/relife-data.ts      # 静态数据（导航/NFT/代币等）
+└── hooks/useScrollReveal.ts # GSAP 滚动动效
+public/assets/              # 游戏素材图片
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 管理后台（可选）
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- 地址：`/admin/login`
+- 默认密码：`admin123`（环境变量 `ADMIN_PASSWORD` 可改）
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 技术栈
 
-## Deploy on Vercel
+- Next.js 16 · React 19 · TypeScript
+- GSAP ScrollTrigger · ECharts · Lenis
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 仓库
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+https://github.com/thanasisboutina611-sudo/re.demo
